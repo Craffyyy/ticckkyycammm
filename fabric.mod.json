@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "tickcam",
+  "version": "${version}",
+  "name": "TickCam",
+  "description": "Client-side gameplay recorder with an in-game playback screen.",
+  "authors": [
+    "Craffy"
+  ],
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "tickcam.TickCam"
+    ]
+  },
+  "mixins": [
+    "tickcam.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
